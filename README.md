@@ -20,6 +20,10 @@ apps. See `~/Projects/elixir/shared_config/WORKSPACE_ASSETS.md`.
 ./deploy_to_linode/deploy.sh deploy.conf
 ```
 
+The Linode is shared with full_circle. `deploy_to_linode/upgrade_debian13_at_server.sh` is a
+one-off Debian 12 → 13 upgrade that covers **both** apps in one run; read its header first. The
+file is identical to full_circle's copy.
+
 ## Learn more
 
   * Official website: https://www.phoenixframework.org/
